@@ -1,0 +1,6 @@
+{
+  "name": "LumiTranslate",
+  "description": "แอปพลิเคชันแปลภาษาอัจฉริยะ 5 ภาษา (ไทย จีน อังกฤษ ญี่ปุ่น เกาหลี) พร้อมระบบเสียงอ่าน ประวัติการแปล และคำศัพท์ที่บันทึกไว้",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
